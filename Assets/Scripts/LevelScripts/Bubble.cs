@@ -1,4 +1,4 @@
-using UnityEngine;
+/*using UnityEngine;
 
 public class Bubble : MonoBehaviour
 {
@@ -10,6 +10,29 @@ public class Bubble : MonoBehaviour
     {
         force = (collision.transform.position - transform.position).normalized * strength;
         collision.rigidbody.AddForce(force, ForceMode.Impulse);
-        
+
+    }
+} */
+
+using UnityEngine;
+
+public class Bubble : MonoBehaviour
+{
+    public float strength = 12f;
+    public float maxSpeed = 25f;
+    public Animation animation;
+
+    void OnCollisionEnter(Collision collision)
+    {
+        Rigidbody rb = collision.rigidbody;
+        if (rb == null) return;
+
+        Vector3 dir = rb.position - transform.position;
+        dir.z = 0;                                   // remove if your game isn't top-down
+        if (dir.sqrMagnitude < 0.0001f) dir = transform.up;   // safety fallback
+        dir.Normalize();
+
+        rb.linearVelocity = Vector3.ClampMagnitude(dir * strength, maxSpeed);
+        if (animation != null) animation.Play();
     }
 }

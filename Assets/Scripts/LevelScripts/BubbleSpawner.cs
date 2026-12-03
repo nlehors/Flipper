@@ -1,11 +1,11 @@
-using UnityEngine;
+/*using UnityEngine;
 
 public class BubbleSpawner : MonoBehaviour
 
 {
     public GameObject bubble;
     public Transform ball;
-    
+
     void OnTriggerEnter(Collider other)
     {        if (!other.CompareTag("Bubble") && !other.CompareTag("Bumper") && !other.CompareTag("Paddle"))
         {
@@ -13,6 +13,35 @@ public class BubbleSpawner : MonoBehaviour
         }
 
     }
-    
 
+
+} */
+
+using UnityEngine;
+
+public class BubbleSpawner : MonoBehaviour
+{
+    public GameObject bubble;
+    public float launchSpeed = 12f;
+    public float spawnOffset = 1.0f;
+    public float cooldown = 0.5f;
+
+    Rigidbody rb;
+    float lastSpawn = -99f;
+
+    void Awake() => rb = GetComponent<Rigidbody>();
+
+    void OnTriggerEnter(Collider other)
+    {
+        if (!other.CompareTag("BubbleSpot")) return;
+        if (Time.time - lastSpawn < cooldown) return;
+        lastSpawn = Time.time;
+
+        Vector3 dir = other.transform.right;   // the spot's red arrow = launch direction
+        Vector3 spawnPos = rb.position - dir * spawnOffset;
+        spawnPos.z = 0f;
+
+        Instantiate(bubble, spawnPos, bubble.transform.rotation);
+        rb.linearVelocity = dir * launchSpeed;
+    }
 }

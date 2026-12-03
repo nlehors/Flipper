@@ -18,7 +18,7 @@ GameObject:
   - component: {fileID: 2587469452729130624}
   m_Layer: 6
   m_Name: Ball
-  m_TagString: Player
+  m_TagString: Ball
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -156,7 +156,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BubbleSpawner
   bubble: {fileID: 2360740646089801618, guid: 899b28b67206f3048aa5a4467f047c00, type: 3}
-  ball: {fileID: 8766380190123469147}
+  launchSpeed: 12
+  spawnOffset: 1
+  cooldown: 0.5
 --- !u!96 &7562739768728097134
 TrailRenderer:
   serializedVersion: 4
