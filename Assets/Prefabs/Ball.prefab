@@ -15,7 +15,6 @@ GameObject:
   - component: {fileID: 2456849514093338265}
   - component: {fileID: 6341798853456551266}
   - component: {fileID: 7562739768728097134}
-  - component: {fileID: 2587469452729130624}
   m_Layer: 6
   m_Name: Ball
   m_TagString: Ball
@@ -278,22 +277,3 @@ TrailRenderer:
   m_Autodestruct: 0
   m_Emitting: 1
   m_ApplyActiveColorSpace: 1
---- !u!114 &2587469452729130624
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5364622501667340479}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6328f33b4516ff34f98cb081ac329c55, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ColliderFixes
-  obstacleLayers:
-    serializedVersion: 2
-    m_Bits: 8
-  mtvColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
-  autoResolve: 0
-  smoothResolve: 1
-  resolveSpeed: 2
