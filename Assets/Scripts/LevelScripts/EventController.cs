@@ -10,7 +10,7 @@ public class EventController : MonoBehaviour
     [SerializeField] UnityEvent onDestroy;
     [SerializeField] public int wallLife;
     
-    public GameManager gameManager;
+    public LevelManager levelManager;
     public int level;
  
     void OnTriggerEnter(Collider other)

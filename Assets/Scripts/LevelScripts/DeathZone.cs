@@ -2,12 +2,12 @@ using UnityEngine;
 
 public class DeathZone : MonoBehaviour
 {
-    public GameManager gameManager;
+    public LevelManager levelManager;
 
     void OnTriggerEnter(Collider other)
     {
         Destroy(other.gameObject);
         
-        gameManager.LoseLife();
+        levelManager.LoseLife();
     }
 }

@@ -2,11 +2,11 @@ using UnityEngine;
 
 public class WinZone : MonoBehaviour
 {
-    public GameManager gameManager;
+    public LevelManager levelManager;
 
     void OnTriggerEnter(Collider other)
     {
         Destroy(other.gameObject);
-        gameManager.GameWin();
+        levelManager.GameWin();
     }
 }

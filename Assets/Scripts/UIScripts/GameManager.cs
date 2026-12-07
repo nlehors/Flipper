@@ -9,7 +9,7 @@ namespace ComicUI
         public static GameManager Instance;
         
         [Header("Start Game")]
-        [SerializeField] private GameObject menu;   
+        [SerializeField] private GameObject mainMenu;   
         [SerializeField] private GameObject level;  
 
         private int score = 0;
@@ -18,7 +18,7 @@ namespace ComicUI
         public void StartGame()
         {
             ResetGame();
-            menu.SetActive(false);
+            mainMenu.SetActive(false);
             level.SetActive(true);
             Time.timeScale = 1f;
         }
@@ -38,14 +38,6 @@ namespace ComicUI
         private void Start()
         {
             ResetGame();
-        }
-
-        private void Update()
-        {
-            if (Input.GetKeyDown(KeyCode.Escape))
-            {
-                QuitGame();
-            }
         }
 
         public void AddScore(int points)
