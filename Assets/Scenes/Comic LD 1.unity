@@ -613,6 +613,7 @@ Transform:
   - {fileID: 1306217698}
   - {fileID: 1140159336}
   - {fileID: 1851042334}
+  - {fileID: 1506553669}
   m_Father: {fileID: 322698505}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &69269543
@@ -2618,7 +2619,7 @@ Transform:
   m_GameObject: {fileID: 192198952}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.0811415, y: 0.14234924, z: 0.89096165}
+  m_LocalPosition: {x: -1.0811462, y: 0.14234924, z: 0.8909912}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -3368,7 +3369,7 @@ Transform:
   m_GameObject: {fileID: 246013095}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.19253635, y: -0.11712575, z: -0.43}
+  m_LocalPosition: {x: 0.19253635, y: 0.063, z: -0.43}
   m_LocalScale: {x: 1.002615, y: 0.52350724, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5286,7 +5287,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 39149582}
-  - {fileID: 1506553669}
   - {fileID: 959129714}
   - {fileID: 89049595}
   - {fileID: 1646982453}
@@ -5392,7 +5392,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -1115.3, y: -86}
+  m_AnchoredPosition: {x: 122.1, y: -86}
   m_SizeDelta: {x: 242.118, y: 67.775}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &326497930
@@ -7126,9 +7126,9 @@ RectTransform:
   - {fileID: 326497929}
   m_Father: {fileID: 703357986}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 1, y: 1}
-  m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -156, y: -43}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -403, y: 275}
   m_SizeDelta: {x: 312, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &400180311
@@ -20117,17 +20117,17 @@ Transform:
   m_GameObject: {fileID: 1506553668}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 9.461151, y: -2.3223495, z: -0.8942871}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1373301457}
+  - {fileID: 192198953}
   - {fileID: 2004212946}
   - {fileID: 1942282907}
-  - {fileID: 192198953}
   - {fileID: 26421842}
   - {fileID: 1833002446}
-  m_Father: {fileID: 322698505}
+  m_Father: {fileID: 39149582}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!21 &1507173418
 Material:
@@ -20290,6 +20290,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4650394411017353405, guid: 088cb2efb4be80a4f99979d957dc9571, type: 3}
       propertyPath: gameManager
+      value: 
+      objectReference: {fileID: 688607456}
+    - target: {fileID: 4650394411017353405, guid: 088cb2efb4be80a4f99979d957dc9571, type: 3}
+      propertyPath: levelManager
       value: 
       objectReference: {fileID: 688607456}
     m_RemovedComponents: []
@@ -24148,7 +24152,7 @@ Transform:
   m_GameObject: {fileID: 1851042333}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0.034899585, w: 0.99939084}
-  m_LocalPosition: {x: -4.7569885, y: 1.1409798, z: 0.46105957}
+  m_LocalPosition: {x: -4.78, y: 0.83, z: 0.46105957}
   m_LocalScale: {x: 4.7587, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -24194,7 +24198,7 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
       - m_Target: {fileID: 688607456}
-        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
+        m_TargetAssemblyTypeName: LevelManager, Assembly-CSharp
         m_MethodName: ChangeLevel
         m_Mode: 1
         m_Arguments:
@@ -25658,7 +25662,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8320164116745870645, guid: b26b3cb5e91aacb448816caaa8ea5d82, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.07
+      value: -0.189
       objectReference: {fileID: 0}
     - target: {fileID: 8320164116745870645, guid: b26b3cb5e91aacb448816caaa8ea5d82, type: 3}
       propertyPath: m_LocalPosition.z
