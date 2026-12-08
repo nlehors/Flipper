@@ -70,7 +70,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 2eed3dfb2e9136243b53929835d61b07, type: 2}
+  - {fileID: 2100000, guid: 7d347a3b6fc508845a1169f5d0967c53, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -133,6 +133,9 @@ MonoBehaviour:
   strength: 10
   animation: {fileID: 217854652062642990}
   pointsValue: 100
+  materialAngry: {fileID: 2100000, guid: 7d347a3b6fc508845a1169f5d0967c53, type: 2}
+  materialSad: {fileID: 2100000, guid: 1f04c8fa6c8748e4c8718034edc7305c, type: 2}
+  particle: {fileID: 4250298743439401460, guid: 184c47b8b8e4c814d8241a901f177515, type: 3}
 --- !u!111 &217854652062642990
 Animation:
   m_ObjectHideFlags: 0
