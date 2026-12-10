@@ -71,7 +71,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: c714cc86998c2a947a88668a42f21a64, type: 2}
+  - {fileID: 2100000, guid: c05f2f5203987ad4eb713a2b24ca529e, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -128,7 +128,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d6cf02e43901d44abb4a066f1a6b4b2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  gameManager: {fileID: 0}
+  levelManager: {fileID: 0}
+  particle: {fileID: 188448375238001462, guid: ceb284bdb4a67b6479894ab011885e9e, type: 3}
 --- !u!198 &498194922191346990
 ParticleSystem:
   m_ObjectHideFlags: 0

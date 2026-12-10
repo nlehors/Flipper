@@ -154,10 +154,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73fb8808373e2c34c90041f6c703c52c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BubbleSpawner
-  bubble: {fileID: 2360740646089801618, guid: 899b28b67206f3048aa5a4467f047c00, type: 3}
   launchSpeed: 12
   spawnOffset: 1
   cooldown: 0.5
+  Bubbles:
+  - {fileID: 2360740646089801618, guid: 899b28b67206f3048aa5a4467f047c00, type: 3}
+  - {fileID: 2360740646089801618, guid: 009e27085ca439c4396936ee8980f5c3, type: 3}
+  - {fileID: 2360740646089801618, guid: 8d293e225185f7d4f80ba5b6e3b27e7c, type: 3}
+  - {fileID: 2360740646089801618, guid: cb11c36c713bb6b4eb791a721c31b30b, type: 3}
 --- !u!96 &7562739768728097134
 TrailRenderer:
   serializedVersion: 4

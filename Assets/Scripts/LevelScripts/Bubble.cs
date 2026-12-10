@@ -20,10 +20,14 @@ public class Bubble : MonoBehaviour
 {
     public float strength = 12f;
     public float maxSpeed = 25f;
-    public Animation animation;
+    [SerializeField] Animation animation;
+    [SerializeField] private GameObject particle;
 
     void OnCollisionEnter(Collision collision)
     {
+        animation.Play();
+        Instantiate(particle, transform.position + new Vector3(0,0,-5), transform.rotation);
+        
         Rigidbody rb = collision.rigidbody;
         if (rb == null) return;
 
@@ -33,6 +37,6 @@ public class Bubble : MonoBehaviour
         dir.Normalize();
 
         rb.linearVelocity = Vector3.ClampMagnitude(dir * strength, maxSpeed);
-        if (animation != null) animation.Play();
+    
     }
 }

@@ -18,7 +18,7 @@ TagManager:
   - UI
   - Ball
   - Paddle
-  - 
+  - Outline
   - 
   - 
   - 
@@ -45,6 +45,12 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Outline
+    uniqueID: 780507715
+    locked: 0
+  - name: Ball
+    uniqueID: 167968129
     locked: 0
   m_RenderingLayers:
   - Default
